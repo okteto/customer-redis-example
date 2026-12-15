@@ -64,7 +64,7 @@ Ensure that the demo runs and you can use the application as intended on the clu
 
 4 - Summarize for our customer.
 Now that you have completed the demo please do a short write up of what it took to accomplish this.
-Include any links to our [documentation](https://www.okteto.com/docs/welcome/overview/).
+Include any links to our [documentation](https://www.okteto.com/docs/).
 The goal would be to succinctly relay to them what it took in hopes that they may understand and repeat it.
 
 5 - Suggest improvements for Okteto.
